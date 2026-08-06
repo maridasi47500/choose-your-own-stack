@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block montitre %}
+debut de mes mots: bienvenue dans choose your own stack
+{% endblock %}
+{% block content %}
+<h1># choose-your-own-stack</h1>
+{% for x in users | reverse %}
+ <li>{{ x["first_name"]  }}</li>
+
+{% endfor %} 
+fin de mes mots : tu choisis une stack entière base de donnée + frontend+backend et un faux ou vrai endroit pour poster
+{% endblock %}
+{% block liens %}
+<a href="/">welcome</a>
+{% endblock %}
+<a href="/add_one_country"> add one country</a><a href="/add_one_user"> add one user</a><a href="/add_one_database"> add one database</a><a href="/add_one_frontend"> add one frontend</a><a href="/add_one_backend"> add one backend</a><a href="/add_one_stack"> add one stack</a><a href="/add_one_posting_style"> add one posting_style</a><a href="/add_one_transport"> add one transport</a><a href="/add_one_interests"> add one interests</a><a href="/add_one_mock_gps"> add one mock_gps</a><a href="/add_one_post"> add one post</a><a href="/add_one_userhasinterests"> add one userhasinterests</a><a href="/add_one_userhastransports"> add one userhastransports</a><a href="/add_one_userhaspostingstyle"> add one userhaspostingstyle</a>
